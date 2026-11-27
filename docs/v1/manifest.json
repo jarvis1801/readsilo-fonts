@@ -1,5 +1,114 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T00:00:00Z",
-  "fonts": []
+  "updatedAt": "2026-11-27T11:38:41Z",
+  "fonts": [
+    {
+      "id": "noto_serif_hk",
+      "version": "2.003",
+      "releaseTag": "noto-serif-hk-v2.003",
+      "assetName": "noto-serif-hk-v2.003.zip",
+      "displayName": "思源宋體（香港）",
+      "displayNameEn": "Noto Serif HK",
+      "cssFamily": "ReadSilo Noto Serif HK",
+      "category": "SERIF",
+      "scripts": [
+        "Hant",
+        "HK"
+      ],
+      "languages": [
+        "zh-HK",
+        "yue"
+      ],
+      "isVariable": true,
+      "isRecommended": true,
+      "sizeAdjustPercent": 100,
+      "archiveSizeBytes": 7647688,
+      "sha256": "f2829588df59546651b5c0fb5e39ecdcbc71608867d0568d1c30cf525c21f90a",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/noto-serif-hk-v2.003/noto-serif-hk-v2.003.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/noto_serif_hk-OFL.txt",
+      "description": "Hong Kong Traditional Chinese editorial serif (variable weights).",
+      "sampleText": "天地玄黃，宇宙洪荒。閱讀讓思緒沉澱。",
+      "faces": [
+        {
+          "file": "variable.woff2",
+          "weight": "200 900",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "shippori_mincho",
+      "version": "2.000",
+      "releaseTag": "shippori-mincho-v2.000",
+      "assetName": "shippori-mincho-v2.000.zip",
+      "displayName": "しっぽり明朝",
+      "displayNameEn": "Shippori Mincho",
+      "cssFamily": "ReadSilo Shippori Mincho",
+      "category": "SERIF",
+      "scripts": [
+        "Jpan"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "isVariable": false,
+      "isRecommended": true,
+      "sizeAdjustPercent": 100,
+      "archiveSizeBytes": 6497374,
+      "sha256": "a02504196114eb9b140bdf08adf93a47e8223802841f0c01f59f90fe5171095e",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/shippori-mincho-v2.000/shippori-mincho-v2.000.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/shippori_mincho-OFL.txt",
+      "description": "Graceful Tsukiji-inspired Japanese Mincho serif for novels and essays.",
+      "sampleText": "あのイーハトーヴォのすきとおった風、夏でも底に冷たさをもつ青いそら。",
+      "faces": [
+        {
+          "file": "regular.woff2",
+          "weight": "400",
+          "style": "normal"
+        },
+        {
+          "file": "bold.woff2",
+          "weight": "700",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "vazirmatn",
+      "version": "33.003",
+      "releaseTag": "vazirmatn-v33.003",
+      "assetName": "vazirmatn-v33.003.zip",
+      "displayName": "وزیرمتن (Vazirmatn)",
+      "displayNameEn": "Vazirmatn",
+      "cssFamily": "ReadSilo Vazirmatn",
+      "category": "SANS",
+      "scripts": [
+        "Arab"
+      ],
+      "languages": [
+        "fa",
+        "ar",
+        "ur"
+      ],
+      "isVariable": true,
+      "isRecommended": true,
+      "sizeAdjustPercent": 100,
+      "archiveSizeBytes": 113687,
+      "sha256": "b8adeec5c348dc0568ffd992e4352fe1f079916c28879217d9680fa158d334ec",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/vazirmatn-v33.003/vazirmatn-v33.003.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/vazirmatn-OFL.txt",
+      "description": "Clean variable Arabic/Persian sans-serif for crisp RTL reading.",
+      "sampleText": "خواندن راحت و شفاف متون طولانی فارسی و عربی.",
+      "faces": [
+        {
+          "file": "variable.woff2",
+          "weight": "100 900",
+          "style": "normal"
+        }
+      ]
+    }
+  ]
 }
