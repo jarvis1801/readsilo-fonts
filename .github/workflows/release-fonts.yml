@@ -1,0 +1,105 @@
+name: Build & Release Font Packs
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Font pack target: 'pilot', 'all', or comma-separated IDs (e.g. noto_serif_hk,shippori_mincho)"
+        required: true
+        default: "pilot"
+        type: string
+      force_rebuild_release:
+        description: "Overwrite existing GitHub Release zip assets if tag already exists"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install font conversion dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build WOFF2 font packs & update manifest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python scripts/build_font_packs.py \
+            --target "${{ inputs.target }}" \
+            --github-repo "${{ github.repository }}"
+
+      - name: Publish GitHub Releases for built packs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if [ ! -f dist/built_releases.json ]; then
+            echo "No remote releases built for this target."
+            exit 0
+          fi
+          python - << 'PY'
+          import json
+          import subprocess
+          from pathlib import Path
+
+          force = "${{ inputs.force_rebuild_release }}".lower() == "true"
+          items = json.loads(Path("dist/built_releases.json").read_text(encoding="utf-8"))
+          for entry in items:
+              tag = entry["tag"]
+              zip_path = entry["zipPath"]
+              fid = entry["id"]
+              exists = subprocess.run(
+                  ["gh", "release", "view", tag],
+                  stdout=subprocess.DEVNULL,
+                  stderr=subprocess.DEVNULL,
+              ).returncode == 0
+
+              if exists:
+                  if force:
+                      print(f"Updating existing release asset for {tag}...")
+                      subprocess.run(["gh", "release", "upload", tag, zip_path, "--clobber"], check=True)
+                  else:
+                      print(f"Release {tag} already exists (skipped; enable force_rebuild_release to overwrite).")
+              else:
+                  print(f"Creating release {tag}...")
+                  subprocess.run([
+                      "gh", "release", "create", tag, zip_path,
+                      "--title", f"ReadSilo Font Pack: {tag}",
+                      "--notes", f"Automated WOFF2 font pack for `{fid}` (SIL OFL 1.1)."
+                  ], check=True)
+          PY
+
+      - name: Validate manifest and live download URLs
+        run: python scripts/validate_manifest.py --check-urls
+
+      - name: Upload bundled Latin WOFF2 artifact
+        if: hashFiles('dist/bundled/**') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: bundled-app-fonts
+          path: dist/bundled/
+          retention-days: 30
+
+      - name: Commit updated manifest & license notices
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/v1/manifest.json licenses/ THIRD_PARTY_NOTICES.md
+          if git diff --cached --quiet; then
+            echo "No manifest or notice changes to commit."
+            exit 0
+          fi
+          git commit -m "chore(fonts): update manifest for target '${{ inputs.target }}' [skip ci]"
+          git push

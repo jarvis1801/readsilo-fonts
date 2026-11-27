@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 1,
+  "githubRepo": "YOUR_GITHUB_USERNAME/readsilo-fonts",
+  "fonts": [
+    {
+      "id": "literata",
+      "releaseSlug": "literata",
+      "version": "3.103",
+      "delivery": "BUNDLED",
+      "pilot": true,
+      "displayName": "Literata",
+      "displayNameEn": "Literata",
+      "cssFamily": "ReadSilo Literata",
+      "category": "SERIF",
+      "scripts": ["Latn", "Grek", "Cyrl", "Viet"],
+      "languages": ["en", "fr", "de", "es", "pt", "it", "pl", "tr", "vi", "ru", "uk", "el"],
+      "sizeAdjustPercent": 100,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Warm book-grade serif tuned for long-form digital reading.",
+      "sampleText": "Sphinx of black quartz, judge my vow.",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/literata"
+      }
+    },
+    {
+      "id": "newsreader",
+      "releaseSlug": "newsreader",
+      "version": "1.010",
+      "delivery": "BUNDLED",
+      "pilot": false,
+      "displayName": "Newsreader",
+      "displayNameEn": "Newsreader",
+      "cssFamily": "ReadSilo Newsreader",
+      "category": "SERIF",
+      "scripts": ["Latn", "Viet"],
+      "languages": ["en", "fr", "de", "es", "pt", "it", "vi"],
+      "sizeAdjustPercent": 102,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Crisp editorial newspaper serif with optical sizing.",
+      "sampleText": "Good typography makes long articles effortless to finish.",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/newsreader"
+      }
+    },
+    {
+      "id": "atkinson_hyperlegible_next",
+      "releaseSlug": "atkinson-hyperlegible-next",
+      "version": "1.000",
+      "delivery": "BUNDLED",
+      "pilot": true,
+      "displayName": "Atkinson Hyperlegible",
+      "displayNameEn": "Atkinson Hyperlegible Next",
+      "cssFamily": "ReadSilo Atkinson",
+      "category": "SANS",
+      "scripts": ["Latn", "Viet"],
+      "languages": ["en", "fr", "de", "es", "pt", "it", "vi"],
+      "sizeAdjustPercent": 100,
+      "licenseName": "SIL OFL 1.1",
+      "description": "High-legibility sans-serif engineered to distinguish lookalike letters.",
+      "sampleText": "Il1 O0 — clear letterforms reduce reading fatigue.",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/atkinsonhyperlegiblenext"
+      }
+    },
+    {
+      "id": "lexend",
+      "releaseSlug": "lexend",
+      "version": "1.000",
+      "delivery": "BUNDLED",
+      "pilot": false,
+      "displayName": "Lexend",
+      "displayNameEn": "Lexend",
+      "cssFamily": "ReadSilo Lexend",
+      "category": "SANS",
+      "scripts": ["Latn", "Viet"],
+      "languages": ["en", "fr", "de", "es", "pt", "it", "vi"],
+      "sizeAdjustPercent": 96,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Relaxed character spacing designed to reduce visual crowding.",
+      "sampleText": "Open spacing helps your eyes glide smoothly across lines.",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/lexend"
+      }
+    },
+    {
+      "id": "jetbrains_mono",
+      "releaseSlug": "jetbrains-mono",
+      "version": "2.304",
+      "delivery": "BUNDLED",
+      "pilot": false,
+      "displayName": "JetBrains Mono",
+      "displayNameEn": "JetBrains Mono",
+      "cssFamily": "ReadSilo JetBrains Mono",
+      "category": "MONO",
+      "scripts": ["Latn", "Cyrl", "Grek"],
+      "languages": ["en", "code"],
+      "sizeAdjustPercent": 95,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Readable monospace typeface for code blocks and technical articles.",
+      "sampleText": "fun main() = println(\"ReadSilo\")",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/jetbrainsmono"
+      }
+    },
+    {
+      "id": "noto_serif_hk",
+      "releaseSlug": "noto-serif-hk",
+      "version": "2.003",
+      "delivery": "ON_DEMAND",
+      "pilot": true,
+      "isRecommended": true,
+      "displayName": "思源宋體（香港）",
+      "displayNameEn": "Noto Serif HK",
+      "cssFamily": "ReadSilo Noto Serif HK",
+      "category": "SERIF",
+      "scripts": ["Hant", "HK"],
+      "languages": ["zh-HK", "yue"],
+      "sizeAdjustPercent": 100,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Hong Kong Traditional Chinese editorial serif (variable weights).",
+      "sampleText": "天地玄黃，宇宙洪荒。閱讀讓思緒沉澱。",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/notoserifhk"
+      }
+    },
+    {
+      "id": "noto_serif_tc",
+      "releaseSlug": "noto-serif-tc",
+      "version": "2.003",
+      "delivery": "ON_DEMAND",
+      "pilot": false,
+      "isRecommended": true,
+      "displayName": "思源宋體（台灣）",
+      "displayNameEn": "Noto Serif TC",
+      "cssFamily": "ReadSilo Noto Serif TC",
+      "category": "SERIF",
+      "scripts": ["Hant", "TW"],
+      "languages": ["zh-TW"],
+      "sizeAdjustPercent": 100,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Taiwan Traditional Chinese editorial serif (variable weights).",
+      "sampleText": "靜心閱讀，從字裡行間看見世界的脈絡。",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/notoseriftc"
+      }
+    },
+    {
+      "id": "lxgw_wenkai_tc",
+      "releaseSlug": "lxgw-wenkai-tc",
+      "version": "1.530",
+      "delivery": "ON_DEMAND",
+      "pilot": false,
+      "isRecommended": false,
+      "displayName": "霞鶩文楷 TC",
+      "displayNameEn": "LXGW WenKai TC",
+      "cssFamily": "ReadSilo LXGW WenKai TC",
+      "category": "SERIF",
+      "scripts": ["Hant", "HK", "TW"],
+      "languages": ["zh-HK", "zh-TW"],
+      "sizeAdjustPercent": 102,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Warm calligraphic Traditional Chinese book font derived from Klee One.",
+      "sampleText": "落霞與孤鶩齊飛，秋水共長天一色。",
+      "source": {
+        "type": "github_release",
+        "repo": "lxgw/LxgwWenkaiTC",
+        "tag": "latest",
+        "assetPatterns": [
+          "LXGWWenKaiTC-Regular.ttf",
+          "LXGWWenKaiTC-Medium.ttf"
+        ],
+        "licenseRepoPath": "LICENSE"
+      }
+    },
+    {
+      "id": "noto_serif_sc",
+      "releaseSlug": "noto-serif-sc",
+      "version": "2.003",
+      "delivery": "ON_DEMAND",
+      "pilot": false,
+      "isRecommended": true,
+      "displayName": "思源宋体（简体）",
+      "displayNameEn": "Noto Serif SC",
+      "cssFamily": "ReadSilo Noto Serif SC",
+      "category": "SERIF",
+      "scripts": ["Hans"],
+      "languages": ["zh-CN", "zh-Hans"],
+      "sizeAdjustPercent": 100,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Simplified Chinese editorial serif (variable weights).",
+      "sampleText": "静心阅读，在文字中感受清晰的秩序与节奏。",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/notoserifsc"
+      }
+    },
+    {
+      "id": "lxgw_wenkai_lite",
+      "releaseSlug": "lxgw-wenkai-lite",
+      "version": "1.530",
+      "delivery": "ON_DEMAND",
+      "pilot": false,
+      "isRecommended": false,
+      "displayName": "霞鹜文楷轻便版",
+      "displayNameEn": "LXGW WenKai Lite",
+      "cssFamily": "ReadSilo LXGW WenKai Lite",
+      "category": "SERIF",
+      "scripts": ["Hans", "Hant"],
+      "languages": ["zh-CN", "zh-Hans", "zh-TW"],
+      "sizeAdjustPercent": 102,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Compact calligraphic Chinese reading typeface covering common glyphs.",
+      "sampleText": "山重水复疑无路，柳暗花明又一村。",
+      "source": {
+        "type": "github_release",
+        "repo": "lxgw/LxgwWenKai-Lite",
+        "tag": "latest",
+        "assetPatterns": [
+          "LXGWWenKaiLite-Regular.ttf",
+          "LXGWWenKaiLite-Medium.ttf"
+        ],
+        "licenseRepoPath": "LICENSE"
+      }
+    },
+    {
+      "id": "shippori_mincho",
+      "releaseSlug": "shippori-mincho",
+      "version": "2.000",
+      "delivery": "ON_DEMAND",
+      "pilot": true,
+      "isRecommended": true,
+      "displayName": "しっぽり明朝",
+      "displayNameEn": "Shippori Mincho",
+      "cssFamily": "ReadSilo Shippori Mincho",
+      "category": "SERIF",
+      "scripts": ["Jpan"],
+      "languages": ["ja"],
+      "sizeAdjustPercent": 100,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Graceful Tsukiji-inspired Japanese Mincho serif for novels and essays.",
+      "sampleText": "あのイーハトーヴォのすきとおった風、夏でも底に冷たさをもつ青いそら。",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/shipporimincho"
+      }
+    },
+    {
+      "id": "biz_udpmincho",
+      "releaseSlug": "biz-udpmincho",
+      "version": "1.050",
+      "delivery": "ON_DEMAND",
+      "pilot": false,
+      "isRecommended": false,
+      "displayName": "BIZ UDP明朝",
+      "displayNameEn": "BIZ UDPMincho",
+      "cssFamily": "ReadSilo BIZ UDPMincho",
+      "category": "SERIF",
+      "scripts": ["Jpan"],
+      "languages": ["ja"],
+      "sizeAdjustPercent": 100,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Morisawa Universal Design Japanese serif optimized for screen legibility.",
+      "sampleText": "読みやすさを追求したユニバーサルデザインの日本語明朝体。",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/bizudpmincho"
+      }
+    },
+    {
+      "id": "noto_serif_jp",
+      "releaseSlug": "noto-serif-jp",
+      "version": "2.003",
+      "delivery": "ON_DEMAND",
+      "pilot": false,
+      "isRecommended": false,
+      "displayName": "Noto Serif JP",
+      "displayNameEn": "Noto Serif JP",
+      "cssFamily": "ReadSilo Noto Serif JP",
+      "category": "SERIF",
+      "scripts": ["Jpan"],
+      "languages": ["ja"],
+      "sizeAdjustPercent": 100,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Broad kanji coverage Japanese serif (variable weights).",
+      "sampleText": "日本語の長文記事や専門書を安定して表示する明朝体。",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/notoserifjp"
+      }
+    },
+    {
+      "id": "pretendard",
+      "releaseSlug": "pretendard",
+      "version": "1.3.9",
+      "delivery": "ON_DEMAND",
+      "pilot": false,
+      "isRecommended": true,
+      "displayName": "Pretendard",
+      "displayNameEn": "Pretendard",
+      "cssFamily": "ReadSilo Pretendard",
+      "category": "SANS",
+      "scripts": ["Kore", "Latn"],
+      "languages": ["ko"],
+      "sizeAdjustPercent": 100,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Modern Korean & multilingual variable sans-serif balanced with Inter.",
+      "sampleText": "다람쥐 헌 쳇바퀴에 타고파 — 깔끔한 한국어 읽기 전용 글꼴.",
+      "source": {
+        "type": "github_release",
+        "repo": "orioncactus/pretendard",
+        "tag": "latest",
+        "zipAssetPattern": "Pretendard-*.zip",
+        "zipMemberPatterns": [
+          "*PretendardVariable.woff2"
+        ],
+        "licenseRepoPath": "LICENSE"
+      }
+    },
+    {
+      "id": "noto_serif_kr",
+      "releaseSlug": "noto-serif-kr",
+      "version": "2.003",
+      "delivery": "ON_DEMAND",
+      "pilot": false,
+      "isRecommended": false,
+      "displayName": "Noto Serif KR",
+      "displayNameEn": "Noto Serif KR",
+      "cssFamily": "ReadSilo Noto Serif KR",
+      "category": "SERIF",
+      "scripts": ["Kore"],
+      "languages": ["ko"],
+      "sizeAdjustPercent": 100,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Classic Korean serif typeface for essays and literary reading.",
+      "sampleText": "깊이 있는 읽기를 위한 단정한 바탕체 계열의 서체입니다.",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/notoserifkr"
+      }
+    },
+    {
+      "id": "vazirmatn",
+      "releaseSlug": "vazirmatn",
+      "version": "33.003",
+      "delivery": "ON_DEMAND",
+      "pilot": true,
+      "isRecommended": true,
+      "displayName": "وزیرمتن (Vazirmatn)",
+      "displayNameEn": "Vazirmatn",
+      "cssFamily": "ReadSilo Vazirmatn",
+      "category": "SANS",
+      "scripts": ["Arab"],
+      "languages": ["fa", "ar", "ur"],
+      "sizeAdjustPercent": 100,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Clean variable Arabic/Persian sans-serif for crisp RTL reading.",
+      "sampleText": "خواندن راحت و شفاف متون طولانی فارسی و عربی.",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/vazirmatn"
+      }
+    },
+    {
+      "id": "noto_naskh_arabic",
+      "releaseSlug": "noto-naskh-arabic",
+      "version": "2.018",
+      "delivery": "ON_DEMAND",
+      "pilot": false,
+      "isRecommended": false,
+      "displayName": "Noto Naskh Arabic",
+      "displayNameEn": "Noto Naskh Arabic",
+      "cssFamily": "ReadSilo Noto Naskh Arabic",
+      "category": "SERIF",
+      "scripts": ["Arab"],
+      "languages": ["ar", "fa", "ur"],
+      "sizeAdjustPercent": 102,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Balanced Naskh editorial style optimized for Arabic UI and body text.",
+      "sampleText": "القراءة المريحة تبدأ بخط واضح ومتوازن.",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/notonaskharabic"
+      }
+    },
+    {
+      "id": "amiri",
+      "releaseSlug": "amiri",
+      "version": "1.000",
+      "delivery": "ON_DEMAND",
+      "pilot": false,
+      "isRecommended": false,
+      "displayName": "أميري (Amiri)",
+      "displayNameEn": "Amiri",
+      "cssFamily": "ReadSilo Amiri",
+      "category": "SERIF",
+      "scripts": ["Arab"],
+      "languages": ["ar"],
+      "sizeAdjustPercent": 104,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Classical Naskh typeface tailored for books and long Arabic prose.",
+      "sampleText": "الكتب بساتين العلماء، والخط الجميل يفتح أبواب الفهم.",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/amiri"
+      }
+    },
+    {
+      "id": "noto_serif_thai",
+      "releaseSlug": "noto-serif-thai",
+      "version": "2.003",
+      "delivery": "ON_DEMAND",
+      "pilot": false,
+      "isRecommended": true,
+      "displayName": "Noto Serif Thai",
+      "displayNameEn": "Noto Serif Thai",
+      "cssFamily": "ReadSilo Noto Serif Thai",
+      "category": "SERIF",
+      "scripts": ["Thai"],
+      "languages": ["th"],
+      "sizeAdjustPercent": 100,
+      "licenseName": "SIL OFL 1.1",
+      "description": "High-contrast serif for comfortable long-form Thai reading.",
+      "sampleText": "การอ่านบทความยาวๆ จะสบายตายิ่งขึ้นด้วยตัวอักษรที่คมชัด",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/notoserifthai"
+      }
+    },
+    {
+      "id": "noto_serif_devanagari",
+      "releaseSlug": "noto-serif-devanagari",
+      "version": "2.004",
+      "delivery": "ON_DEMAND",
+      "pilot": false,
+      "isRecommended": true,
+      "displayName": "Noto Serif Devanagari",
+      "displayNameEn": "Noto Serif Devanagari",
+      "cssFamily": "ReadSilo Noto Serif Devanagari",
+      "category": "SERIF",
+      "scripts": ["Deva"],
+      "languages": ["hi", "mr", "ne"],
+      "sizeAdjustPercent": 100,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Clean serif for Hindi and Devanagari long-form articles.",
+      "sampleText": "स्पष्ट और संतुलित अक्षर लंबे लेख पढ़ने को सरल बनाते हैं।",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/notoserifdevanagari"
+      }
+    },
+    {
+      "id": "frank_ruhl_libre",
+      "releaseSlug": "frank-ruhl-libre",
+      "version": "2.000",
+      "delivery": "ON_DEMAND",
+      "pilot": false,
+      "isRecommended": true,
+      "displayName": "Frank Ruhl Libre",
+      "displayNameEn": "Frank Ruhl Libre",
+      "cssFamily": "ReadSilo Frank Ruhl Libre",
+      "category": "SERIF",
+      "scripts": ["Hebr"],
+      "languages": ["he"],
+      "sizeAdjustPercent": 100,
+      "licenseName": "SIL OFL 1.1",
+      "description": "Classic Israeli book and newspaper serif for RTL Hebrew reading.",
+      "sampleText": "קריאה ממושכת ונוחה בגופן ספרותי ברור ומאוזן.",
+      "source": {
+        "type": "google_fonts",
+        "path": "ofl/frankruhllibre"
+      }
+    }
+  ]
+}
