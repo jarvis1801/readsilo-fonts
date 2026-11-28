@@ -11,7 +11,6 @@ import fnmatch
 import hashlib
 import json
 import os
-import re
 import shutil
 import sys
 import zipfile
@@ -31,6 +30,7 @@ NOTICES_FILE = ROOT_DIR / "THIRD_PARTY_NOTICES.md"
 CACHE_DIR = ROOT_DIR / ".cache"
 DIST_DIR = ROOT_DIR / "dist"
 
+SHARED_RELEASE_TAG = "fonts-v1"
 HTTP_TIMEOUT_SEC = 120
 
 
@@ -211,12 +211,7 @@ def fetch_github_release_source(font_entry: dict[str, Any], work_dir: Path) -> t
 
 
 def inspect_font_metadata(font_path: Path) -> dict[str, Any]:
-    if font_path.suffix.lower() == ".woff2":
-        # WOFF2 can also be opened directly by TTFont when brotli is installed
-        tt = TTFont(str(font_path))
-    else:
-        tt = TTFont(str(font_path))
-
+    tt = TTFont(str(font_path))
     try:
         is_variable = "fvar" in tt
         min_w = 400
@@ -289,7 +284,6 @@ def select_faces(font_paths: list[Path]) -> tuple[bool, list[dict[str, Any]]]:
         if selected:
             return True, selected
 
-    # Static fallback: pick Regular (400), Bold (700 -> fallback 600/500), plus Italic variants
     normals = [i for i in infos if not i["is_italic"]]
     italics = [i for i in infos if i["is_italic"]]
 
@@ -393,7 +387,6 @@ def process_font(font_entry: dict[str, Any], github_repo: str) -> dict[str, Any]
     stage_dir.mkdir(parents=True, exist_ok=True)
 
     faces_meta: list[dict[str, Any]] = []
-    all_weights: list[int] = []
     for face in chosen_faces:
         out_woff2 = stage_dir / face["out_name"]
         convert_to_woff2(face["src"], out_woff2)
@@ -404,7 +397,6 @@ def process_font(font_entry: dict[str, Any], github_repo: str) -> dict[str, Any]
             "weight": face["css_weight"],
             "style": face["css_style"],
         })
-        all_weights.extend(face["weight_values"])
 
     if license_path and license_path.is_file():
         shutil.copy2(license_path, stage_dir / "OFL.txt")
@@ -441,11 +433,10 @@ def process_font(font_entry: dict[str, Any], github_repo: str) -> dict[str, Any]
             "woff2Bytes": total_bytes,
         }
 
-    # ON_DEMAND: create immutable GitHub Release ZIP (store .woff2 uncompressed since Brotli is already optimal)
+    # ON_DEMAND: package all remote packs under the unified SHARED_RELEASE_TAG ('fonts-v1')
     slug = font_entry.get("releaseSlug", font_id.replace("_", "-"))
-    release_tag = f"{slug}-v{version}"
-    zip_name = f"{release_tag}.zip"
-    release_dir = DIST_DIR / "releases" / release_tag
+    zip_name = f"{slug}-v{version}.zip"
+    release_dir = DIST_DIR / "releases"
     release_dir.mkdir(parents=True, exist_ok=True)
     zip_path = release_dir / zip_name
 
@@ -458,7 +449,7 @@ def process_font(font_entry: dict[str, Any], github_repo: str) -> dict[str, Any]
 
     archive_bytes = zip_path.stat().st_size
     archive_sha = sha256_hex(zip_path)
-    download_url = f"https://github.com/{github_repo}/releases/download/{release_tag}/{zip_name}"
+    download_url = f"https://github.com/{github_repo}/releases/download/{SHARED_RELEASE_TAG}/{zip_name}"
     license_url = f"https://raw.githubusercontent.com/{github_repo}/main/licenses/{font_id}-OFL.txt"
 
     print(f"  => Archive {zip_path.name}: {archive_bytes / (1024 * 1024):.2f} MB (sha256={archive_sha[:12]}...)")
@@ -466,7 +457,7 @@ def process_font(font_entry: dict[str, Any], github_repo: str) -> dict[str, Any]
     manifest_item = {
         "id": font_id,
         "version": version,
-        "releaseTag": release_tag,
+        "releaseTag": SHARED_RELEASE_TAG,
         "assetName": zip_name,
         "displayName": font_entry["displayName"],
         "displayNameEn": font_entry["displayNameEn"],
@@ -489,7 +480,7 @@ def process_font(font_entry: dict[str, Any], github_repo: str) -> dict[str, Any]
     return {
         "delivery": "ON_DEMAND",
         "manifest_item": manifest_item,
-        "releaseTag": release_tag,
+        "releaseTag": SHARED_RELEASE_TAG,
         "zipPath": str(zip_path),
     }
 
@@ -573,7 +564,6 @@ def main() -> int:
                 "zipPath": result["zipPath"],
             })
 
-    # Keep manifest order aligned with sources.json
     ordered_ids = [e["id"] for e in all_entries]
     ordered_fonts = [manifest_by_id[fid] for fid in ordered_ids if fid in manifest_by_id]
 
