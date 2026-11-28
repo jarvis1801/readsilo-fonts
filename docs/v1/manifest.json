@@ -1,5 +1,586 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-27T00:00:00Z",
-  "fonts": []
+  "updatedAt": "2026-11-27T11:53:28Z",
+  "fonts": [
+    {
+      "id": "noto_serif_hk",
+      "version": "2.003",
+      "releaseTag": "noto-serif-hk-v2.003",
+      "assetName": "noto-serif-hk-v2.003.zip",
+      "displayName": "思源宋體（香港）",
+      "displayNameEn": "Noto Serif HK",
+      "cssFamily": "ReadSilo Noto Serif HK",
+      "category": "SERIF",
+      "scripts": [
+        "Hant",
+        "HK"
+      ],
+      "languages": [
+        "zh-HK",
+        "yue"
+      ],
+      "isVariable": true,
+      "isRecommended": true,
+      "sizeAdjustPercent": 100,
+      "archiveSizeBytes": 7647688,
+      "sha256": "6a7b00c927d0d8046ca3bb4823a744869da3f205f027a08b932974e388bae4e0",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/noto-serif-hk-v2.003/noto-serif-hk-v2.003.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/noto_serif_hk-OFL.txt",
+      "description": "Hong Kong Traditional Chinese editorial serif (variable weights).",
+      "sampleText": "天地玄黃，宇宙洪荒。閱讀讓思緒沉澱。",
+      "faces": [
+        {
+          "file": "variable.woff2",
+          "weight": "200 900",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "noto_serif_tc",
+      "version": "2.003",
+      "releaseTag": "noto-serif-tc-v2.003",
+      "assetName": "noto-serif-tc-v2.003.zip",
+      "displayName": "思源宋體（台灣）",
+      "displayNameEn": "Noto Serif TC",
+      "cssFamily": "ReadSilo Noto Serif TC",
+      "category": "SERIF",
+      "scripts": [
+        "Hant",
+        "TW"
+      ],
+      "languages": [
+        "zh-TW"
+      ],
+      "isVariable": true,
+      "isRecommended": true,
+      "sizeAdjustPercent": 100,
+      "archiveSizeBytes": 7659672,
+      "sha256": "d51c3d84c9f7b91482ba0e49d757a278fdaf5d660e440b0cda0e55ff7bfebd22",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/noto-serif-tc-v2.003/noto-serif-tc-v2.003.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/noto_serif_tc-OFL.txt",
+      "description": "Taiwan Traditional Chinese editorial serif (variable weights).",
+      "sampleText": "靜心閱讀，從字裡行間看見世界的脈絡。",
+      "faces": [
+        {
+          "file": "variable.woff2",
+          "weight": "200 900",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "lxgw_wenkai_tc",
+      "version": "1.530",
+      "releaseTag": "lxgw-wenkai-tc-v1.530",
+      "assetName": "lxgw-wenkai-tc-v1.530.zip",
+      "displayName": "霞鶩文楷 TC",
+      "displayNameEn": "LXGW WenKai TC",
+      "cssFamily": "ReadSilo LXGW WenKai TC",
+      "category": "SERIF",
+      "scripts": [
+        "Hant",
+        "HK",
+        "TW"
+      ],
+      "languages": [
+        "zh-HK",
+        "zh-TW"
+      ],
+      "isVariable": false,
+      "isRecommended": false,
+      "sizeAdjustPercent": 102,
+      "archiveSizeBytes": 11745370,
+      "sha256": "fd12c710ce7d32d5c3371c404405704a2c6adc3ba3dd9e3f3401d02b5f86566d",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/lxgw-wenkai-tc-v1.530/lxgw-wenkai-tc-v1.530.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/lxgw_wenkai_tc-OFL.txt",
+      "description": "Warm calligraphic Traditional Chinese book font derived from Klee One.",
+      "sampleText": "落霞與孤鶩齊飛，秋水共長天一色。",
+      "faces": [
+        {
+          "file": "regular.woff2",
+          "weight": "400",
+          "style": "normal"
+        },
+        {
+          "file": "bold.woff2",
+          "weight": "700",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "noto_serif_sc",
+      "version": "2.003",
+      "releaseTag": "noto-serif-sc-v2.003",
+      "assetName": "noto-serif-sc-v2.003.zip",
+      "displayName": "思源宋体（简体）",
+      "displayNameEn": "Noto Serif SC",
+      "cssFamily": "ReadSilo Noto Serif SC",
+      "category": "SERIF",
+      "scripts": [
+        "Hans"
+      ],
+      "languages": [
+        "zh-CN",
+        "zh-Hans"
+      ],
+      "isVariable": true,
+      "isRecommended": true,
+      "sizeAdjustPercent": 100,
+      "archiveSizeBytes": 11034944,
+      "sha256": "01d98010f34e8e0f8307e5ca0e4c93b5e16200e80f14660dd822ee8a866dffff",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/noto-serif-sc-v2.003/noto-serif-sc-v2.003.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/noto_serif_sc-OFL.txt",
+      "description": "Simplified Chinese editorial serif (variable weights).",
+      "sampleText": "静心阅读，在文字中感受清晰的秩序与节奏。",
+      "faces": [
+        {
+          "file": "variable.woff2",
+          "weight": "200 900",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "lxgw_wenkai_lite",
+      "version": "1.530",
+      "releaseTag": "lxgw-wenkai-lite-v1.530",
+      "assetName": "lxgw-wenkai-lite-v1.530.zip",
+      "displayName": "霞鹜文楷轻便版",
+      "displayNameEn": "LXGW WenKai Lite",
+      "cssFamily": "ReadSilo LXGW WenKai Lite",
+      "category": "SERIF",
+      "scripts": [
+        "Hans",
+        "Hant"
+      ],
+      "languages": [
+        "zh-CN",
+        "zh-Hans",
+        "zh-TW"
+      ],
+      "isVariable": false,
+      "isRecommended": false,
+      "sizeAdjustPercent": 102,
+      "archiveSizeBytes": 11018348,
+      "sha256": "cb5fdbbc499f192d4949799bf4ee3f6f80df9c3df302bb843b2d8c0080dfac7b",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/lxgw-wenkai-lite-v1.530/lxgw-wenkai-lite-v1.530.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/lxgw_wenkai_lite-OFL.txt",
+      "description": "Compact calligraphic Chinese reading typeface covering common glyphs.",
+      "sampleText": "山重水复疑无路，柳暗花明又一村。",
+      "faces": [
+        {
+          "file": "regular.woff2",
+          "weight": "400",
+          "style": "normal"
+        },
+        {
+          "file": "bold.woff2",
+          "weight": "700",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "shippori_mincho",
+      "version": "2.000",
+      "releaseTag": "shippori-mincho-v2.000",
+      "assetName": "shippori-mincho-v2.000.zip",
+      "displayName": "しっぽり明朝",
+      "displayNameEn": "Shippori Mincho",
+      "cssFamily": "ReadSilo Shippori Mincho",
+      "category": "SERIF",
+      "scripts": [
+        "Jpan"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "isVariable": false,
+      "isRecommended": true,
+      "sizeAdjustPercent": 100,
+      "archiveSizeBytes": 6497374,
+      "sha256": "3db1932f51352cdf54aa4619a12d6fe4b23d6ce2ecf06b00e390f7716c3b4802",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/shippori-mincho-v2.000/shippori-mincho-v2.000.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/shippori_mincho-OFL.txt",
+      "description": "Graceful Tsukiji-inspired Japanese Mincho serif for novels and essays.",
+      "sampleText": "あのイーハトーヴォのすきとおった風、夏でも底に冷たさをもつ青いそら。",
+      "faces": [
+        {
+          "file": "regular.woff2",
+          "weight": "400",
+          "style": "normal"
+        },
+        {
+          "file": "bold.woff2",
+          "weight": "700",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "biz_udpmincho",
+      "version": "1.050",
+      "releaseTag": "biz-udpmincho-v1.050",
+      "assetName": "biz-udpmincho-v1.050.zip",
+      "displayName": "BIZ UDP明朝",
+      "displayNameEn": "BIZ UDPMincho",
+      "cssFamily": "ReadSilo BIZ UDPMincho",
+      "category": "SERIF",
+      "scripts": [
+        "Jpan"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "isVariable": false,
+      "isRecommended": false,
+      "sizeAdjustPercent": 100,
+      "archiveSizeBytes": 6602293,
+      "sha256": "d562ed047b9362343735bc7d2d469bc2f304b8694940a2d65592e231bbc18d37",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/biz-udpmincho-v1.050/biz-udpmincho-v1.050.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/biz_udpmincho-OFL.txt",
+      "description": "Morisawa Universal Design Japanese serif optimized for screen legibility.",
+      "sampleText": "読みやすさを追求したユニバーサルデザインの日本語明朝体。",
+      "faces": [
+        {
+          "file": "regular.woff2",
+          "weight": "400",
+          "style": "normal"
+        },
+        {
+          "file": "bold.woff2",
+          "weight": "700",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "noto_serif_jp",
+      "version": "2.003",
+      "releaseTag": "noto-serif-jp-v2.003",
+      "assetName": "noto-serif-jp-v2.003.zip",
+      "displayName": "Noto Serif JP",
+      "displayNameEn": "Noto Serif JP",
+      "cssFamily": "ReadSilo Noto Serif JP",
+      "category": "SERIF",
+      "scripts": [
+        "Jpan"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "isVariable": true,
+      "isRecommended": false,
+      "sizeAdjustPercent": 100,
+      "archiveSizeBytes": 5967931,
+      "sha256": "6966bdc07a1876e02b8b88b0c5ec5fd600c9984ba11fd8a97d9d256ad13a8a1e",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/noto-serif-jp-v2.003/noto-serif-jp-v2.003.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/noto_serif_jp-OFL.txt",
+      "description": "Broad kanji coverage Japanese serif (variable weights).",
+      "sampleText": "日本語の長文記事や専門書を安定して表示する明朝体。",
+      "faces": [
+        {
+          "file": "variable.woff2",
+          "weight": "200 900",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "pretendard",
+      "version": "1.3.9",
+      "releaseTag": "pretendard-v1.3.9",
+      "assetName": "pretendard-v1.3.9.zip",
+      "displayName": "Pretendard",
+      "displayNameEn": "Pretendard",
+      "cssFamily": "ReadSilo Pretendard",
+      "category": "SANS",
+      "scripts": [
+        "Kore",
+        "Latn"
+      ],
+      "languages": [
+        "ko"
+      ],
+      "isVariable": true,
+      "isRecommended": true,
+      "sizeAdjustPercent": 100,
+      "archiveSizeBytes": 2060339,
+      "sha256": "139d4b0b3c33cb0c1e9b066bdeeffda8f53ff53608de4cf702d76986e4b7d71d",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/pretendard-v1.3.9/pretendard-v1.3.9.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/pretendard-OFL.txt",
+      "description": "Modern Korean & multilingual variable sans-serif balanced with Inter.",
+      "sampleText": "다람쥐 헌 쳇바퀴에 타고파 — 깔끔한 한국어 읽기 전용 글꼴.",
+      "faces": [
+        {
+          "file": "variable.woff2",
+          "weight": "45 930",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "noto_serif_kr",
+      "version": "2.003",
+      "releaseTag": "noto-serif-kr-v2.003",
+      "assetName": "noto-serif-kr-v2.003.zip",
+      "displayName": "Noto Serif KR",
+      "displayNameEn": "Noto Serif KR",
+      "cssFamily": "ReadSilo Noto Serif KR",
+      "category": "SERIF",
+      "scripts": [
+        "Kore"
+      ],
+      "languages": [
+        "ko"
+      ],
+      "isVariable": true,
+      "isRecommended": false,
+      "sizeAdjustPercent": 100,
+      "archiveSizeBytes": 5861687,
+      "sha256": "2f90aa9327c90e95146162f435204090e1d8b743995c86bbf7827679ea469db7",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/noto-serif-kr-v2.003/noto-serif-kr-v2.003.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/noto_serif_kr-OFL.txt",
+      "description": "Classic Korean serif typeface for essays and literary reading.",
+      "sampleText": "깊이 있는 읽기를 위한 단정한 바탕체 계열의 서체입니다.",
+      "faces": [
+        {
+          "file": "variable.woff2",
+          "weight": "200 900",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "vazirmatn",
+      "version": "33.003",
+      "releaseTag": "vazirmatn-v33.003",
+      "assetName": "vazirmatn-v33.003.zip",
+      "displayName": "وزیرمتن (Vazirmatn)",
+      "displayNameEn": "Vazirmatn",
+      "cssFamily": "ReadSilo Vazirmatn",
+      "category": "SANS",
+      "scripts": [
+        "Arab"
+      ],
+      "languages": [
+        "fa",
+        "ar",
+        "ur"
+      ],
+      "isVariable": true,
+      "isRecommended": true,
+      "sizeAdjustPercent": 100,
+      "archiveSizeBytes": 113687,
+      "sha256": "99319943693fc9a1b9ab3bd891b5200f737d6ec510bb459509eb3a7b9f49ec29",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/vazirmatn-v33.003/vazirmatn-v33.003.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/vazirmatn-OFL.txt",
+      "description": "Clean variable Arabic/Persian sans-serif for crisp RTL reading.",
+      "sampleText": "خواندن راحت و شفاف متون طولانی فارسی و عربی.",
+      "faces": [
+        {
+          "file": "variable.woff2",
+          "weight": "100 900",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "noto_naskh_arabic",
+      "version": "2.018",
+      "releaseTag": "noto-naskh-arabic-v2.018",
+      "assetName": "noto-naskh-arabic-v2.018.zip",
+      "displayName": "Noto Naskh Arabic",
+      "displayNameEn": "Noto Naskh Arabic",
+      "cssFamily": "ReadSilo Noto Naskh Arabic",
+      "category": "SERIF",
+      "scripts": [
+        "Arab"
+      ],
+      "languages": [
+        "ar",
+        "fa",
+        "ur"
+      ],
+      "isVariable": true,
+      "isRecommended": false,
+      "sizeAdjustPercent": 102,
+      "archiveSizeBytes": 126274,
+      "sha256": "3203651189c29b3a294aa52df087043c2b5a4799383d04593c72fcc7f23df72a",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/noto-naskh-arabic-v2.018/noto-naskh-arabic-v2.018.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/noto_naskh_arabic-OFL.txt",
+      "description": "Balanced Naskh editorial style optimized for Arabic UI and body text.",
+      "sampleText": "القراءة المريحة تبدأ بخط واضح ومتوازن.",
+      "faces": [
+        {
+          "file": "variable.woff2",
+          "weight": "400 700",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "amiri",
+      "version": "1.000",
+      "releaseTag": "amiri-v1.000",
+      "assetName": "amiri-v1.000.zip",
+      "displayName": "أميري (Amiri)",
+      "displayNameEn": "Amiri",
+      "cssFamily": "ReadSilo Amiri",
+      "category": "SERIF",
+      "scripts": [
+        "Arab"
+      ],
+      "languages": [
+        "ar"
+      ],
+      "isVariable": false,
+      "isRecommended": false,
+      "sizeAdjustPercent": 104,
+      "archiveSizeBytes": 587095,
+      "sha256": "2ee84c28a3c60e02701825ea4f1ef1e66d06fbfe89a420e341635f190e9b426f",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/amiri-v1.000/amiri-v1.000.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/amiri-OFL.txt",
+      "description": "Classical Naskh typeface tailored for books and long Arabic prose.",
+      "sampleText": "الكتب بساتين العلماء، والخط الجميل يفتح أبواب الفهم.",
+      "faces": [
+        {
+          "file": "regular.woff2",
+          "weight": "400",
+          "style": "normal"
+        },
+        {
+          "file": "bold.woff2",
+          "weight": "700",
+          "style": "normal"
+        },
+        {
+          "file": "italic.woff2",
+          "weight": "400",
+          "style": "italic"
+        },
+        {
+          "file": "bold-italic.woff2",
+          "weight": "700",
+          "style": "italic"
+        }
+      ]
+    },
+    {
+      "id": "noto_serif_thai",
+      "version": "2.003",
+      "releaseTag": "noto-serif-thai-v2.003",
+      "assetName": "noto-serif-thai-v2.003.zip",
+      "displayName": "Noto Serif Thai",
+      "displayNameEn": "Noto Serif Thai",
+      "cssFamily": "ReadSilo Noto Serif Thai",
+      "category": "SERIF",
+      "scripts": [
+        "Thai"
+      ],
+      "languages": [
+        "th"
+      ],
+      "isVariable": true,
+      "isRecommended": true,
+      "sizeAdjustPercent": 100,
+      "archiveSizeBytes": 135916,
+      "sha256": "fad274de2e1bcb396ee38229fda22dbd57005cab5b218a29f0aaad8ec4199bd2",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/noto-serif-thai-v2.003/noto-serif-thai-v2.003.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/noto_serif_thai-OFL.txt",
+      "description": "High-contrast serif for comfortable long-form Thai reading.",
+      "sampleText": "การอ่านบทความยาวๆ จะสบายตายิ่งขึ้นด้วยตัวอักษรที่คมชัด",
+      "faces": [
+        {
+          "file": "variable.woff2",
+          "weight": "100 900",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "noto_serif_devanagari",
+      "version": "2.004",
+      "releaseTag": "noto-serif-devanagari-v2.004",
+      "assetName": "noto-serif-devanagari-v2.004.zip",
+      "displayName": "Noto Serif Devanagari",
+      "displayNameEn": "Noto Serif Devanagari",
+      "cssFamily": "ReadSilo Noto Serif Devanagari",
+      "category": "SERIF",
+      "scripts": [
+        "Deva"
+      ],
+      "languages": [
+        "hi",
+        "mr",
+        "ne"
+      ],
+      "isVariable": true,
+      "isRecommended": true,
+      "sizeAdjustPercent": 100,
+      "archiveSizeBytes": 303864,
+      "sha256": "24d2bfa8b746301396da2bc6f65b515d736e98747f32a97e3973419e55e87a6e",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/noto-serif-devanagari-v2.004/noto-serif-devanagari-v2.004.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/noto_serif_devanagari-OFL.txt",
+      "description": "Clean serif for Hindi and Devanagari long-form articles.",
+      "sampleText": "स्पष्ट और संतुलित अक्षर लंबे लेख पढ़ने को सरल बनाते हैं।",
+      "faces": [
+        {
+          "file": "variable.woff2",
+          "weight": "100 900",
+          "style": "normal"
+        }
+      ]
+    },
+    {
+      "id": "frank_ruhl_libre",
+      "version": "2.000",
+      "releaseTag": "frank-ruhl-libre-v2.000",
+      "assetName": "frank-ruhl-libre-v2.000.zip",
+      "displayName": "Frank Ruhl Libre",
+      "displayNameEn": "Frank Ruhl Libre",
+      "cssFamily": "ReadSilo Frank Ruhl Libre",
+      "category": "SERIF",
+      "scripts": [
+        "Hebr"
+      ],
+      "languages": [
+        "he"
+      ],
+      "isVariable": true,
+      "isRecommended": true,
+      "sizeAdjustPercent": 100,
+      "archiveSizeBytes": 78774,
+      "sha256": "758a51ca51446b3907492ad9b8fa2a71ddcf89c1157e7e41eeff1d63d3ae6f5c",
+      "downloadUrl": "https://github.com/jarvis1801/readsilo-fonts/releases/download/frank-ruhl-libre-v2.000/frank-ruhl-libre-v2.000.zip",
+      "licenseName": "SIL OFL 1.1",
+      "licenseUrl": "https://raw.githubusercontent.com/jarvis1801/readsilo-fonts/main/licenses/frank_ruhl_libre-OFL.txt",
+      "description": "Classic Israeli book and newspaper serif for RTL Hebrew reading.",
+      "sampleText": "קריאה ממושכת ונוחה בגופן ספרותי ברור ומאוזן.",
+      "faces": [
+        {
+          "file": "variable.woff2",
+          "weight": "300 900",
+          "style": "normal"
+        }
+      ]
+    }
+  ]
 }
